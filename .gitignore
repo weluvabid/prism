@@ -3,6 +3,7 @@
 
 # Local config and outputs
 *.png
+!docs/images/*.png
 *.svg
 .env
 .env.*

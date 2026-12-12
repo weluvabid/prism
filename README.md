@@ -4,6 +4,47 @@ Prism turns terminal text you provide into a polished PNG.
 
 The default theme is Monochrome. Six additional built-in themes and custom TOML themes are available. Prism normalizes the supplied text, then applies its own typography, spacing, palette, and terminal window.
 
+## Preview
+
+All seven built-in themes, rendered from the same terminal input:
+
+<p align="center">
+  <a href="docs/images/monochrome.png"><img src="docs/images/monochrome.png" alt="Prism Monochrome theme preview" width="100%" /></a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="docs/images/github-dark.png"><img src="docs/images/github-dark.png" alt="Prism GitHub Dark theme preview" width="100%" /></a>
+      <p align="center"><strong>GitHub Dark</strong></p>
+    </td>
+    <td width="50%">
+      <a href="docs/images/github-light.png"><img src="docs/images/github-light.png" alt="Prism GitHub Light theme preview" width="100%" /></a>
+      <p align="center"><strong>GitHub Light</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="docs/images/catppuccin-mocha.png"><img src="docs/images/catppuccin-mocha.png" alt="Prism Catppuccin Mocha theme preview" width="100%" /></a>
+      <p align="center"><strong>Catppuccin Mocha</strong></p>
+    </td>
+    <td width="50%">
+      <a href="docs/images/nord.png"><img src="docs/images/nord.png" alt="Prism Nord theme preview" width="100%" /></a>
+      <p align="center"><strong>Nord</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="docs/images/dracula.png"><img src="docs/images/dracula.png" alt="Prism Dracula theme preview" width="100%" /></a>
+      <p align="center"><strong>Dracula</strong></p>
+    </td>
+    <td width="50%">
+      <a href="docs/images/rose-pine.png"><img src="docs/images/rose-pine.png" alt="Prism Rose Pine theme preview" width="100%" /></a>
+      <p align="center"><strong>Rose Pine</strong></p>
+    </td>
+  </tr>
+</table>
+
 ## Install
 
 Install from a checkout with a stable Rust toolchain:
